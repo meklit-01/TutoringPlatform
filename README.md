@@ -58,9 +58,3 @@ and 08:00 UTC in summer. A stored UTC value would be wrong for half the year.
 | GET, POST | `/api/sessions` |
 | POST | `/api/sessions/{id}/cancel`, `/complete`, `/rating` |
 
-## Limits (kept simple on purpose)
-- No login: anyone can act as any student or manage any tutor. Add authentication before real use.
-- Data is saved to `backend/TutoringApi/data.json`. Delete it to reset the demo data.
-  It suits one server process; use EF Core with a real database after that.
-- Availability windows cannot cross midnight, and there are no holidays or one-off days off.
-- Slots start every 30, 60 or 90 minutes (the chosen length) from the window start.
