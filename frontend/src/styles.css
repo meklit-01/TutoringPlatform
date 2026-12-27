@@ -1,0 +1,19 @@
+:root { font-family: system-ui, sans-serif; color: #1c2430; background: #f5f6f8; }
+main { max-width: 820px; margin: 0 auto; padding: 1rem; }
+header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+h1 { font-size: 1.4rem; }
+h3 { margin: 0 0 .5rem; }
+nav { display: flex; gap: .4rem; }
+button, select, input { font: inherit; padding: .4rem .7rem; border: 1px solid #c5ccd6; border-radius: 6px; background: #fff; max-width: 100%; }
+button { cursor: pointer; }
+button:hover:not(:disabled) { border-color: #2457c5; }
+button:disabled { opacity: .4; cursor: default; }
+nav button.active { background: #2457c5; color: #fff; }
+.bar { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; margin: .6rem 0; }
+.bar label { display: flex; gap: .4rem; align-items: center; flex-wrap: wrap; }
+.card { display: block; background: #fff; border: 1px solid #e0e4ea; border-radius: 8px; padding: 1rem; margin: .75rem 0; }
+.slots { display: flex; flex-wrap: wrap; gap: .5rem; }
+.slots button { display: flex; flex-direction: column; align-items: center; }
+small, .muted { color: #66707f; }
+.error { color: #a4161a; background: #fdecec; padding: .6rem; border-radius: 6px; }
+.ok { color: #14602e; background: #e7f6ec; padding: .6rem; border-radius: 6px; }
